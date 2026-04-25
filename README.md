@@ -1,9 +1,9 @@
 # Customer Segmentation, Revenue & Profitability Dashboard
 
 ## Overview
-This project analyzes customer behavior, segmentation, revenue, and profitability using Excel.
+This project analyzes customer behavior, segmentation, revenue, and profitability using only Excel.
 
-An interactive dashboard was built using pivot tables, KPIs, charts, and slicers to provide insights into customer segments and business performance.
+An interactive dashboard was built using pivot tables, KPIs, charts, and slicers to provide insights into customer segments and business performance using only excel.
 
 ## Objectives
 - Segment customers based on income and spending behavior
@@ -14,8 +14,8 @@ An interactive dashboard was built using pivot tables, KPIs, charts, and slicers
 ## Tools Used
 - Microsoft Excel
 - Pivot Tables
-- Dashboard Design
-- Data Cleaning
+- Microsoft Excel Dashboard Design
+- Data Cleaning in Excel
 
 ## Key Insights
 - Regular customers generated the highest total revenue
